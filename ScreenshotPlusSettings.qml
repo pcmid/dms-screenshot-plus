@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "lib/Config.js" as Config
 import "lib/Ocr.js" as Ocr
 import "lib/Tools.js" as Tools
@@ -135,7 +136,7 @@ PluginSettings {
         width: parent.width
         spacing: Theme.spacingM
 
-        DankButton {
+        DButton {
             id: testButton
             text: I18n.trFor("screenshotPlus", "Test")
             iconName: "play_arrow"

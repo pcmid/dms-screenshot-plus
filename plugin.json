@@ -14,7 +14,7 @@
         "daemon": "./ScreenshotPlusDaemon.qml"
     },
     "settings": "./ScreenshotPlusSettings.qml",
-    "requires_dms": ">=1.6.0",
+    "requires_dms": ">=2.0.0",
     "requires": [],
     "permissions": [
         "settings_read",
