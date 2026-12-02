@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 import "lib/Tools.js" as Tools
 
 // The toolbar that follows the selection, plus the color / size panel.
@@ -43,7 +44,7 @@ Item {
 
     function closePanel() { panelOpen = false }
 
-    component BarButton: DankActionButton {
+    component BarButton: DActionButton {
         buttonSize: 32
         iconSize: 20
         iconColor: Theme.surfaceText
@@ -96,7 +97,7 @@ Item {
                 width: 18
                 height: 32
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: "drag_indicator"
                     size: 20
@@ -267,7 +268,7 @@ Item {
                     }
                 }
 
-                DankActionButton {
+                DActionButton {
                     iconName: "colorize"
                     buttonSize: 26
                     iconSize: 16

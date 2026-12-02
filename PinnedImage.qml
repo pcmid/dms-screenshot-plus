@@ -3,6 +3,7 @@ import Quickshell
 import Quickshell.Wayland
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 // One pinned capture: the exported picture kept on screen where the
 // selection was, above normal windows, until it is closed.
@@ -224,7 +225,7 @@ PanelWindow {
         onTriggered: win.barShown = false
     }
 
-    component BarButton: DankActionButton {
+    component BarButton: DActionButton {
         buttonSize: 32
         iconSize: 20
         iconColor: Theme.surfaceText
